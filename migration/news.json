@@ -1,7 +1,73 @@
 {
-  "builtAt": "2026-11-28T13:56:49.885Z",
+  "builtAt": "2026-11-29T13:59:38.313Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "eeacf87e54650995",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Ασφυκτιούν οι χώροι φιλοξενίας στην Κρήτη – Στους 3.300 οι μετανάστες που έφθασαν στο νησί",
+      "url": "https://www.ertnews.gr/eidiseis/asfyktioun-oi-xoroi-filoksenias-stin-kriti-stous-3-300-oi-metanastes-pou-efthasan-sto-nisi/",
+      "publishedAt": "2026-11-29T13:21:18.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
+      "kind": "news"
+    },
+    {
+      "id": "737754e1504744c8",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Rescatados dos cayucos con más de 131 personas migrantes a bordo en aguas próximas a El Hierro",
+      "url": "https://www.europapress.es/islas-canarias/noticia-rescatados-dos-cayucos-mas-131-personas-migrantes-bordo-aguas-proximas-hierro-20261129102345.html",
+      "publishedAt": "2026-11-29T09:23:45.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
+      "kind": "news"
+    },
+    {
+      "id": "f0fbd1143bbd468e",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Un muerto entre las 219 personas rescatadas en dos cayucos en El Hierro",
+      "url": "https://www.canarias7.es/politica/muerto-219-personas-rescatadas-dos-cayucos-hierro-20261129094908-nt.html",
+      "publishedAt": "2026-11-29T08:49:09.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
+      "kind": "news"
+    },
+    {
+      "id": "4a968ef9b60964b8",
+      "route": "eastern-med",
+      "outlet": "Euronews",
+      "lang": "en",
+      "headline": "Two migrants die as more than 1,100 reach Greek islands in two days",
+      "url": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days",
+      "publishedAt": "2026-11-28T16:30:40.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
+      "kind": "news"
+    },
+    {
+      "id": "b6fd0c089af20975",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Game of cayucos: cayuco que no pesca, cayuco que emigra.",
+      "url": "https://www.canarias7.es/politica/game-cayucos-cayuco-pesca-cayuco-emigra-20261128151039-nt.html",
+      "publishedAt": "2026-11-28T14:41:48.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
+      "kind": "news"
+    },
+    {
+      "id": "fddb18ed871aecef",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Περίπου 1.100 αφίξεις μεταναστών νότια της Κρήτης και Γαύδο – Δύο άνθρωποι χωρίς τις αισθήσεις τους",
+      "url": "https://www.ertnews.gr/eidiseis/peripou-1-100-afikseis-metanaston-notia-tis-kritis-kai-gaydo-dyo-anthropoi-xoris-tis-aisthiseis-tous/",
+      "publishedAt": "2026-11-28T13:48:02.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
+      "kind": "news"
+    },
     {
       "id": "2187b32c678f4995",
       "route": "eastern-med",
@@ -33,6 +99,17 @@
       "url": "https://www.ertnews.gr/eidiseis/ispania-stous-14-anilthan-oi-nekroi-metanastes-se-ploiario-sta-anoixta-ton-kanarion-nison/",
       "publishedAt": "2026-11-28T03:54:00.000Z",
       "readAt": "2026-11-28T13:56:49.885Z",
+      "kind": "news"
+    },
+    {
+      "id": "7e69b413666b83b0",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Llega a La Restinga (El Hierro) el cayuco rescatado este viernes con 14 fallecidos a bordo",
+      "url": "https://www.europapress.es/islas-canarias/noticia-llega-restinga-hierro-cayuco-rescatado-viernes-14-fallecidos-bordo-20261127230614.html",
+      "publishedAt": "2026-11-27T22:06:14.000Z",
+      "readAt": "2026-11-29T13:59:38.313Z",
       "kind": "news"
     },
     {
@@ -826,39 +903,6 @@
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
-    },
-    {
-      "id": "41cc51ec4dd31ebc",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "New integration declaration clarifies rights, obligations and expectations for newly-arrived refugees",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-integreringserklaring-trer-i-kraft-1.-januar-2027/id3186944/",
-      "publishedAt": "2026-10-30T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "bce34973e92d8402",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Ministers of the Interior of Latvia and Estonia discuss migration issues",
-      "url": "https://www.iem.gov.lv/lv/EE1030",
-      "publishedAt": "2026-10-30T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "f4b4a9052cd49906",
-      "route": "eu-policy",
-      "outlet": "ECRE",
-      "lang": "en",
-      "headline": "ATLANTIC ROUTE and SPAIN: Major drop in irregular crossings so far in 2026 ― More deaths and rescues ― Canary Islands government and parliament call for additional support from Spanish government and EU ― Dozens freed from trafficking network in Guinea-Bissau",
-      "url": "https://ecre.org/atlantic-route-and-spain-major-drop-in-irregular-crossings-so-far-in-2026-%e2%80%95-more-deaths-and-rescues-%e2%80%95-canary-islands-government-and-parliament-call-for-additional-support-from-spanish/",
-      "publishedAt": "2026-10-29T14:30:53.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
     }
   ],
   "skippedByWordRule": 0,
@@ -866,7 +910,7 @@
     {
       "feed": "Keep Talking Greece: https://www.keeptalkinggreece.com/tag/migrants/feed/",
       "reason": "HTTP 415",
-      "at": "2026-11-28T13:56:49.885Z"
+      "at": "2026-11-29T13:59:38.313Z"
     }
   ]
 }
