@@ -1,7 +1,73 @@
 {
-  "builtAt": "2026-11-29T13:59:38.313Z",
+  "builtAt": "2026-11-30T16:38:08.763Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "16d43c5251b67bd1",
+      "route": "eastern-med",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Greece: Over 1,700 migrants arrive or rescued off Crete in 48 hours, two bodies recovered",
+      "url": "https://www.infomigrants.net/en/post/75018/greece-over-1700-migrants-arrive-or-rescued-off-crete-in-48-hours-two-bodies-recovered",
+      "publishedAt": "2026-11-30T15:38:48.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "news"
+    },
+    {
+      "id": "5340a23be360f1ee",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Στην κλειστή δομή παραμονής στους Αθανάτους μεταφέρονται οι μετανάστες – Περισσότερα από 3.000 άτομα έφθασαν στην Κρήτη το Σαββατοκύριακο",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/stin-kleisti-domi-paramonis-stous-athanatous-metaferontai-oi-metanastes-perissotera-apo-3-000-atoma-efthasan-stin-kriti-to-savvatokyriako/",
+      "publishedAt": "2026-11-30T13:27:36.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "news"
+    },
+    {
+      "id": "a90a3a60e38b57eb",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Canarias registra su peor noviembre migratorio con 15.581 personas, 163 embarcaciones y 19 fallecidos",
+      "url": "https://www.europapress.es/islas-canarias/noticia-canarias-registra-peor-noviembre-migratorio-15581-personas-163-embarcaciones-19-fallecidos-20261130140403.html",
+      "publishedAt": "2026-11-30T13:04:03.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "news"
+    },
+    {
+      "id": "12939bd9e4b07ce2",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Canary Islands: Migrant boat deaths rise to 15 as arrivals remain high",
+      "url": "https://www.infomigrants.net/en/post/75017/canary-islands-migrant-boat-deaths-rise-to-15-as-arrivals-remain-high",
+      "publishedAt": "2026-11-30T12:59:38.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "news"
+    },
+    {
+      "id": "d504230f276ad316",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Ιεράπετρα: Νεκρός άνδρας εντοπίστηκε μεταξύ Μύρτου και Τερτσών – Εξετάζεται αν πρόκειται για μετανάστη από την άφιξη της Κυριακής",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/iraklio/ierapetra-nekros-andras-entopistike-metaksy-myrtou-kai-tertson-eksetazetai-an-prokeitai-gia-metanasti-apo-tin-afiksi-tis-kyriakis/",
+      "publishedAt": "2026-11-30T12:03:44.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "news"
+    },
+    {
+      "id": "3e874ae0e9386c48",
+      "route": "western-med",
+      "outlet": "El Faro de Ceuta",
+      "lang": "es",
+      "headline": "Salvamento rescata a 14 inmigrantes, dos de ellos menores, en una patera rumbo a Algeciras",
+      "url": "https://elfarodeceuta.es/actualidad/frontera-inmigracion/salvamento-rescata-inmigrantes-dos-menores-patera-rumbo-algeciras/",
+      "publishedAt": "2026-11-30T10:58:48.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "news"
+    },
     {
       "id": "eeacf87e54650995",
       "route": "eastern-med",
@@ -183,7 +249,7 @@
       "route": "eu-policy",
       "outlet": "EUAA",
       "lang": "en",
-      "headline": "GBV and human trafficking: Authorities sign charter for closer cooperation to better protect vulnerable asylum applicants",
+      "headline": "OFII and OFPRA strengthen coordination when identifying victims of human trafficking or gender-based violence",
       "url": "https://www.ofii.fr/violences-et-traite-une-cooperation-renforcee-pour-mieux-proteger-les-demandeurs-dasile/",
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "readAt": "2026-11-28T13:56:49.885Z",
@@ -397,6 +463,17 @@
       "publishedAt": "2026-11-23T06:25:34.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "news"
+    },
+    {
+      "id": "161d3f1be1e61487",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Ombudsman meets European Commission about role in independent monitoring mechanism",
+      "url": "https://www.provedor-jus.pt/reuniao-com-o-diretor-geral-adjunto-da-direcao-geral-da-migracao-e-dos-assuntos-internos-dg-home-da-comissao-europeia/",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "readAt": "2026-11-30T16:38:08.763Z",
+      "kind": "policy"
     },
     {
       "id": "2c31acaaed43d0a6",
@@ -906,11 +983,5 @@
     }
   ],
   "skippedByWordRule": 0,
-  "failed": [
-    {
-      "feed": "Keep Talking Greece: https://www.keeptalkinggreece.com/tag/migrants/feed/",
-      "reason": "HTTP 415",
-      "at": "2026-11-29T13:59:38.313Z"
-    }
-  ]
+  "failed": []
 }
