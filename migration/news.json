@@ -1,7 +1,73 @@
 {
-  "builtAt": "2026-11-30T16:38:08.763Z",
+  "builtAt": "2026-12-01T23:31:44.296Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "d4a0641a3b4930e4",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Tres muertos y alrededor de 120 desaparecidos en un cayuco que viajaba de Senegal a Canarias",
+      "url": "https://www.canarias7.es/politica/tres-muertos-alrededor-120-desaparecidos-tras-llegar-20261201175144-nt.html",
+      "publishedAt": "2026-12-01T16:54:31.000Z",
+      "readAt": "2026-12-01T23:31:44.296Z",
+      "kind": "news"
+    },
+    {
+      "id": "f575a3da99f85b37",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Συνεχίζεται η επιχείρηση διάσωσης εγκλωβισμένων μεταναστών στη Γαύδο – Ένας νεκρός, 170 διασωθέντες από την Κυριακή",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/chania/synexizetai-i-epixeirisi-diasosis-egklovismenon-metanaston-sti-gaydo-enas-nekros-170-diasothentes-apo-tin-kyriaki/",
+      "publishedAt": "2026-12-01T15:28:00.000Z",
+      "readAt": "2026-12-01T23:31:44.296Z",
+      "kind": "news"
+    },
+    {
+      "id": "e2e46a1cb09655c6",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "More than 3,000 migrants rescued off Mauritania in last ten days",
+      "url": "https://www.infomigrants.net/en/post/75041/more-than-3000-migrants-rescued-off-mauritania-in-last-ten-days",
+      "publishedAt": "2026-12-01T15:16:09.000Z",
+      "readAt": "2026-12-01T23:31:44.296Z",
+      "kind": "news"
+    },
+    {
+      "id": "1ec685b58075443c",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Rescatan cuatro pateras con unos 328 migrantes en aguas próximas a El Hierro",
+      "url": "https://www.europapress.es/islas-canarias/noticia-rescatan-cuatro-pateras-328-migrantes-aguas-proximas-hierro-20261201091918.html",
+      "publishedAt": "2026-12-01T08:19:18.000Z",
+      "readAt": "2026-12-01T23:31:44.296Z",
+      "kind": "news"
+    },
+    {
+      "id": "f917d7088756007c",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Ηράκλειο: Σε λειτουργία η νέα δομή φιλοξενίας μεταναστών εν μέσω αντιδράσεων – Ανησυχία για νέες αφίξεις στην Κρήτη",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/iraklio/irakleio-se-leitourgia-i-nea-domi-filoksenias-metanaston-en-meso-antidraseon-anisyxia-gia-nees-afikseis-stin-kriti/",
+      "publishedAt": "2026-12-01T07:01:22.000Z",
+      "readAt": "2026-12-01T23:31:44.296Z",
+      "kind": "news"
+    },
+    {
+      "id": "b44f9c0dfb3fb85c",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Κρήτη: Περισσότεροι από 3.000 μετανάστες έφτασαν στο νησί τα τελευταία 24ωρα – Προσωρινή φιλοξενία κάτω από δύσκολες συνθήκες",
+      "url": "https://www.ertnews.gr/eidiseis/ellada/kriti-perissoteroi-apo-3-000-metanastes-eftasan-sto-nisi-ta-teleytaia-24ora-prosorini-filoksenia-kato-apo-dyskoles-synthikes/",
+      "publishedAt": "2026-11-30T17:11:54.000Z",
+      "readAt": "2026-12-01T23:31:44.296Z",
+      "kind": "news"
+    },
     {
       "id": "16d43c5251b67bd1",
       "route": "eastern-med",
