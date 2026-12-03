@@ -1,7 +1,51 @@
 {
-  "builtAt": "2026-12-01T23:31:44.296Z",
+  "builtAt": "2026-12-03T04:40:33.456Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "b3a8db267bf5459f",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Mauritania rescata a 176 migrantes que viajaban hacia Canarias y confirma la muerte de una niña",
+      "url": "https://www.canarias7.es/politica/mauritania-rescata-176-migrantes-viajaban-canarias-confirma-20261202193208-nt.html",
+      "publishedAt": "2026-12-02T18:32:08.000Z",
+      "readAt": "2026-12-03T04:40:33.456Z",
+      "kind": "news"
+    },
+    {
+      "id": "a6b667899e23eef0",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Γαύδος: Ολοκληρώθηκε η επιχείρηση διάσωσης  μεταναστών και προσφύγων με τη συνδρομή της ΕΜΑΚ – Αποκλειστικό βίντεο του ΕΡΤnews",
+      "url": "https://www.ertnews.gr/eidiseis/gaydos-oloklirothike-i-epixeirisi-diasosis-metanaston-kai-prosfygon-me-ti-syndromi-tis-emak-apokleistiko-vinteo-tou-ertnews/",
+      "publishedAt": "2026-12-02T18:20:46.000Z",
+      "readAt": "2026-12-03T04:40:33.456Z",
+      "kind": "news"
+    },
+    {
+      "id": "1ce9fdd419d3f7fb",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Πρόσφυγες και μετανάστες στην Κρήτη: Ασφυκτικά γεμάτο και χωρίς υποδομές το νησί – Δύο νεκροί στη Γαύδο",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/iraklio/prosfyges-kai-metanastes-stin-kriti-asfyktika-gemato-kai-xoris-ypodomes-to-nisi-dyo-nekroi-sti-gaydo/",
+      "publishedAt": "2026-12-02T15:10:26.000Z",
+      "readAt": "2026-12-03T04:40:33.456Z",
+      "kind": "news"
+    },
+    {
+      "id": "c37d17236c03593d",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Mauritania: Dozens killed as migrant boat capsize",
+      "url": "https://www.infomigrants.net/en/post/75062/mauritania-dozens-killed-as-migrant-boat-capsize",
+      "publishedAt": "2026-12-02T11:28:16.000Z",
+      "readAt": "2026-12-03T04:40:33.456Z",
+      "kind": "news"
+    },
     {
       "id": "d4a0641a3b4930e4",
       "route": "atlantic",
@@ -850,6 +894,17 @@
       "kind": "policy"
     },
     {
+      "id": "0f423dedf534752a",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "New automated notification service for applications and residence documents",
+      "url": "https://www.gov.cy/en/migration/new-automated-notification-service-for-applications-and-residence-documents/",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "readAt": "2026-12-03T04:40:33.456Z",
+      "kind": "policy"
+    },
+    {
       "id": "a774fcddf8ba38c7",
       "route": "eu-policy",
       "outlet": "EUAA",
@@ -967,83 +1022,6 @@
       "headline": "Deputy Minister of Migration and Asylum calls on EU Member States to regain control of migration",
       "url": "https://migration.gov.gr/en/sevi-voloydaki-apo-tis-vryxelles-i-eyropi-prepei-na-anaktisei-ton-elegcho-tis-metanasteysis/",
       "publishedAt": "2026-11-04T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "baa12f38deea0240",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Think tank PROVIDUS calls on the new Parliament to create a unified migration policy",
-      "url": "https://providus.lv/raksti/domnica-providus-aicina-veidot-vienotu-migracijas-politiku/",
-      "publishedAt": "2026-11-03T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "b2897b995cf0fc4d",
-      "route": "central-med",
-      "outlet": "Melting Pot",
-      "lang": "it",
-      "headline": "Tratta di Stato: un seminario per discutere le espulsioni e la vendita di persone migranti tra Tunisia e Libia",
-      "url": "https://www.meltingpot.org/2026/11/tratta-di-stato-un-seminario-per-discutere-le-espulsioni-e-la-vendita-di-persone-migranti-tra-tunisia-e-libia/",
-      "publishedAt": "2026-11-02T12:56:26.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
-    },
-    {
-      "id": "05bc3c4b875d48f4",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Center for Legal Aid publishes information brochure on screening",
-      "url": "https://centerforlegalaid.com/proczedurata-po-skrining-broshura/",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "3e88646c56efa81d",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Council of Ministers adopts national plan against trafficking and serious exploitation",
-      "url": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/4998/Adottato-il-Piano-Nazionale-contro-la-tratta-e-il-grave-sfruttamento",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "628c6fb64fa5ff85",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Refugee Support Aegean publishes report on reception in Greece for the first half of 2026",
-      "url": "https://rsaegean.org/en/statistics-on-reception-refugee-camps-in-greece-first-half-of-2026/",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "9e254df929ba2ff5",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "UDI grants to fund initiatives to inform illegally-residing persons about assisted returns",
-      "url": "https://www.udi.no/aktuelt/tilskot-til-informasjonstiltak-om-assistert-retur/",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "ee5e0431e5d04936",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "ISTAT publishes a report on human trafficking in Italy",
-      "url": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/4999/Lo%20sfruttamento%20lavorativo%20diventa%20la%20forma%20prevalente",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
     }
