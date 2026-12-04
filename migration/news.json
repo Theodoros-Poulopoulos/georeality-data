@@ -1,7 +1,51 @@
 {
-  "builtAt": "2026-12-03T04:40:33.456Z",
+  "builtAt": "2026-12-04T05:47:16.833Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "92f7af50b9150aa7",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Llegan a El Hierro dos cayucos de Gambia con 284 inmigrantes, entre ellos 12 menores",
+      "url": "https://www.canarias7.es/politica/llegan-hierro-dos-cayucos-gambia-284-inmigrantes-20261203220215-nt.html",
+      "publishedAt": "2026-12-03T21:06:45.000Z",
+      "readAt": "2026-12-04T05:47:16.833Z",
+      "kind": "news"
+    },
+    {
+      "id": "9b6acdd291347c18",
+      "route": "eastern-med",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Greece: South Sudanese teenager arrested for steering migrant boat",
+      "url": "https://www.infomigrants.net/en/post/75090/greece-south-sudanese-teenager-arrested-for-steering-migrant-boat",
+      "publishedAt": "2026-12-03T14:08:48.000Z",
+      "readAt": "2026-12-04T05:47:16.833Z",
+      "kind": "news"
+    },
+    {
+      "id": "61ab029e7c029d90",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Grief grips Senegalese town after deadly migrant boat tragedy off Mauritania",
+      "url": "https://www.infomigrants.net/en/post/75086/grief-grips-senegalese-town-after-deadly-migrant-boat-tragedy-off-mauritania",
+      "publishedAt": "2026-12-03T11:27:18.000Z",
+      "readAt": "2026-12-04T05:47:16.833Z",
+      "kind": "news"
+    },
+    {
+      "id": "d72553fb52a12fe9",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Diócesis canarias apelan a honrar la memoria de los 224 migrantes muertos en Mauritania: \"Que el mar no borre sus vidas\"",
+      "url": "https://www.europapress.es/islas-canarias/noticia-diocesis-canarias-apelan-honrar-memoria-224-migrantes-muertos-mauritania-mar-no-borre-vidas-20261203105302.html",
+      "publishedAt": "2026-12-03T09:53:02.000Z",
+      "readAt": "2026-12-04T05:47:16.833Z",
+      "kind": "news"
+    },
     {
       "id": "b3a8db267bf5459f",
       "route": "atlantic",
@@ -898,7 +942,7 @@
       "route": "eu-policy",
       "outlet": "EUAA",
       "lang": "en",
-      "headline": "New automated notification service for applications and residence documents",
+      "headline": "Migration Department launches new automated notification service for applications and residence documents",
       "url": "https://www.gov.cy/en/migration/new-automated-notification-service-for-applications-and-residence-documents/",
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "readAt": "2026-12-03T04:40:33.456Z",
@@ -991,39 +1035,6 @@
       "publishedAt": "2026-11-04T12:32:50.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "news"
-    },
-    {
-      "id": "3b1a425d5d25f4d4",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "OPI reports increase in number of Ukrainians requesting a residence permit in 2026",
-      "url": "https://www.inclusion.gob.es/w/aumenta-casi-un-9-el-numero-de-personas-ucranianas-con-autorizacion-de-residencia-en-nuestro-pais-en-el-ultimo-ano",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "667c4d626208276a",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "SAR Chairman reiterates long-standing partnership with the Bulgarian Red Cross",
-      "url": "https://aref.government.bg/en/node/1392",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "e0e7827e855a0e3b",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Deputy Minister of Migration and Asylum calls on EU Member States to regain control of migration",
-      "url": "https://migration.gov.gr/en/sevi-voloydaki-apo-tis-vryxelles-i-eyropi-prepei-na-anaktisei-ton-elegcho-tis-metanasteysis/",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
     }
   ],
   "skippedByWordRule": 0,
